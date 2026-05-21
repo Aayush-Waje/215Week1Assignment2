@@ -1,0 +1,21 @@
+<!-- I used console logging to make sure the calculations in my code were calculating correctly. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Week 1 Assignment 2</title>
+</head>
+<body>
+    <script>
+        var bill = prompt("Enter your bill amount:");
+        console.log("Original Bill: " + bill);
+        var taxedBill = bill * 1.07;
+        console.log("Taxed Bill: " + taxedBill);
+        var tip = taxedBill * 0.15;
+        console.log("Tip Amount: " + tip);
+        var finalTotal = taxedBill + tip;
+        console.log("Final Total: " + finalTotal);
+        alert("Your final bill total is $" + finalTotal.toFixed(2));
+    </script>
+</body>
+</html>
